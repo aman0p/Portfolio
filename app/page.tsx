@@ -114,10 +114,10 @@ const ProfileCard: React.FC = () => {
 
         <div className="mt-3 text-center">
           <p className="text-xs sm:text-sm font-bold text-gray-800 dark:text-white">
-            Manushwi Raj Bhardwaj
+            Aman Kumar Pal
           </p>
           <p className="text-[10px] sm:text-xs text-gray-600 dark:text-gray-300">
-            Fullstack Developer
+            Fullstack Developer | AI Developer  
           </p>
           <div className="flex justify-end mt-2">
             <span className="text-sm sm:text-lg font-bold text-gray-800 dark:text-white">
@@ -280,42 +280,41 @@ const PaperDocument: React.FC<PaperDocumentProps> = ({ children }) => {
 // ----------------------
 const Portfolio: React.FC = () => {
   const socialLinks = [
-    { icon: Twitter, href: "https://x.com/Manushwi", label: "Twitter" },
+    { icon: Twitter, href: "https://x.com/AmaNpal002", label: "Twitter" },
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/in/manushwi-raj-bhardwaj/",
+      href: "https://www.linkedin.com/in/aman-kumar-pal-79b40826b/",
       label: "LinkedIn",
     },
-    { icon: Github, href: "https://github.com/manushwi", label: "GitHub" },
-    { icon: Code, href: "https://leetcode.com/u/Manushwi/", label: "Leetcode" },
-    { icon: FileText, href: "/resume.pdf", label: "Resume", download: true },
+    { icon: Github, href: "https://github.com/aman0p", label: "GitHub" },
+    { icon: Instagram, href: "https://www.instagram.com/ft.amann_", label: "Instagram" },
   ];
 
   const projects: ProjectCardProps[] = [
     {
-      title: "Manime",
+      title: "Volunteer Management",
       description:
-        "Modern web application for finding information about your favourite anime.",
-      tech: ["React", "Tailwind", "GSAP"],
+        "Modern web application for Volunteer Management for managing events like concerts, Corporate events, etc.",
+      tech: [ "Next.js", "React", "Tailwind", "GSAP", "Neon", "postgres", "radis", "resend", "upstash"],
       status: "Live",
       image: "./card2.png",
-      href: "https://manime-manushwi.netlify.app/",
+      href: "https://volunteer-step-events-eta.vercel.app/",
     },
     {
-      title: "AUITS",
-      description: "A ful fledge webpage for managing customers and admin.",
-      tech: ["React", "Tailwind"],
+      title: "E-commerce Platform",
+      description: "A web platform for enterprise to manage their business operations like customer management, product management, order management, etc. with admin panel like Amazon, Flipkart, Myntra etc.",
+      tech: ["React.js", "Tailwind CSS", "MongoDB", "Express.js", "Node.js"],
       status: "Live",
       image: "/card3.png",
-      href: "https://auits-manushwi.netlify.app/",
+      href: "https://forever-frontend-topaz.vercel.app/",
     },
     {
-      title: "Codefetch",
-      description: "Image processing tool for content creators",
-      tech: ["React", "Chrome API", "manifest.json"],
-      status: "Beta",
+      title: "Enterprise Web Platform",
+      description: "",
+      tech: ["Next.js", "React.js", "Tailwind CSS", "Node.js"],
+      status: "Live",
       image: "/card1.png",
-      href: "https://codefetch.netlify.app/",
+      href: "https://step-eevents-for-clients.vercel.app/",
     },
     {
       title: "EcoLoop",
@@ -331,8 +330,8 @@ const Portfolio: React.FC = () => {
   const skills = [
     { category: "Frontend", skills: ["React", "Tailwind CSS"] },
     { category: "Backend", skills: ["Node.js", "MongoDB", "Express.js"] },
-    { category: "Tools", skills: ["Git", "Figma", "Photoshop"] },
-    { category: "Other", skills: ["UI/UX Design", "Chess", "Sketching"] },
+    { category: "Framework", skills: ["Next.js", "Django"] },
+    { category: "Tools", skills: ["Git", "Github", "Docker"] },
   ];
 
   return (
@@ -349,7 +348,7 @@ const Portfolio: React.FC = () => {
                   HUMAN NAME:
                 </p>
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-gray-900 dark:text-white leading-tight">
-                  MANUSHWI RAJ <br /> BHARDWAJ
+                  Aman Kumar <br /> Pal
                 </h1>
               </div>
 
@@ -385,12 +384,12 @@ const Portfolio: React.FC = () => {
 
           {/* Socials - Responsive */}
           <div className="mt-12 sm:mt-16 pt-6 sm:pt-8">
-            {socialLinks.map(({ icon: Icon, href, label, download }, i) => (
+            {socialLinks.map(({ icon: Icon, href, label }, i) => (
               <a
                 key={i}
                 href={href}
-                download={download ? "" : undefined}
-                target={download ? "_self" : "_blank"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`flex items-center justify-center p-3 sm:p-4 h-16 sm:h-20 mb-4 sm:mb-5 
                 dark:border-gray-600 hover:border-black-600 transition-all duration-200 group
                 ${i % 2 === 0 ? "flex-row" : "flex-row-reverse"}`}
@@ -415,7 +414,7 @@ const Portfolio: React.FC = () => {
                 INTERESTING PROJECTS
               </h2>
               <a
-                href="https://github.com/manushwi"
+                href="https://github.com/aman0p"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-400 underline"
@@ -458,7 +457,7 @@ const Portfolio: React.FC = () => {
               <div className="space-y-3 sm:space-y-4">
                 <div>
                   <h3 className="text-base sm:text-lg font-bold">
-                    B.Tech in Computer Science and Engineering
+                    B.Tech in Information Technology
                   </h3>
                   <p className="text-sm sm:text-base text-gray-950 dark:text-gray-400">
                     2024 - 2028
@@ -537,8 +536,8 @@ const Portfolio: React.FC = () => {
                       className="text-emerald-700 dark:text-emerald-400 flex-shrink-0"
                       size={16}
                     />
-                    <span className="text-xs sm:text-sm text-gray-800 dark:text-gray-300 break-all">
-                      manushwi.work@gmail.com
+                    <span className="text-xs sm:text-sm font-bold text-gray-800 dark:text-gray-300 break-all">
+                      pal.amankr1290@gmail.com
                     </span>
                   </div>
                   <div className="flex items-center space-x-2 sm:space-x-3">
@@ -546,8 +545,8 @@ const Portfolio: React.FC = () => {
                       className="text-emerald-700 dark:text-emerald-400 flex-shrink-0"
                       size={16}
                     />
-                    <span className="text-xs sm:text-sm text-gray-800 dark:text-gray-300">
-                      +91 8920976910
+                    <span className="text-xs sm:text-sm font-bold text-gray-800 dark:text-gray-300">
+                      +91 7217674192
                     </span>
                   </div>
                   <div className="flex items-center space-x-2 sm:space-x-3">
@@ -555,8 +554,8 @@ const Portfolio: React.FC = () => {
                       className="text-emerald-700 dark:text-emerald-400 flex-shrink-0"
                       size={16}
                     />
-                    <span className="text-xs sm:text-sm text-gray-800 dark:text-gray-300">
-                      India
+                    <span className="text-xs sm:text-sm font-bold text-gray-800 dark:text-gray-300">
+                     New Delhi, India
                     </span>
                   </div>
                 </div>
@@ -575,7 +574,7 @@ const Portfolio: React.FC = () => {
 
         <TextScroll
           className="font-display text-center text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-semibold tracking-tighter text-black dark:text-white md:leading-[5rem]"
-          text="MRB!!  "
+          text="Aman Kr. Pal !!  "
           default_velocity={5}
         />
       </PaperDocument>

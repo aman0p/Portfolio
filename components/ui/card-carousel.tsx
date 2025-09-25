@@ -27,7 +27,7 @@ interface CarouselProps {
 
 export const CardCarousel: React.FC<CarouselProps> = ({
   cards,
-  autoplayDelay = 1500,
+  autoplayDelay = 1000,
   showPagination = true,
   showNavigation = true,
 }) => {

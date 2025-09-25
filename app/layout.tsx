@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Manushwi Raj Bhardwaj",
-  description: "Manushwi Raj Bhardwaj Portfolio",
+  title: "Aman Kumar Pal",
+  description: "Aman Kumar Pal Portfolio",
   openGraph: {
-    title: "Manushwi Raj Bhardwaj",
+    title: "Aman Kumar Pal",
     description: "Showcasing my projects and skills.",
     url: "https://manushwi.vercel.app/", // replace with your domain once ready
-    siteName: "Manushwi Raj Bhardwaj",
+    siteName: "Aman Kumar Pal",
     images: [
       {
         url: "https://your-vercel-url.vercel.app/preview.png", // put your preview image in /public
@@ -34,10 +34,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manushwi Raj Bhardwaj",
+    title: "Aman Kumar Pal",
     description: "Showcasing my projects and skills.",
     images: ["/ss.png"],
-    creator: "@manushwi", // optional
+    creator: "@aman0p", // optional
   },
 };
 
